@@ -4,3 +4,5 @@ You’ll need to use many types of loops for this assignment.  Some may be neste
 ![Image 2](https://github.com/rkate383/CS101L/blob/main/Assignment3/Screenshots/Screen%20Shot%202021-09-23%20at%2010.11.17%20AM.png)
 
 First the code prints the welcome message to Flarsheim Guesser then prompts the user to think of a number one through 100. Next The program asks the user for the remainders of their number and calculates the number. The program then outputs the number calculated by the program and asks the user if they want to play again.
+
+![Image 3](https://github.com/rkate383/CS101L/blob/main/Assignment3/Screenshots/Screen%20Shot%202021-09-23%20at%2010.12.24%20AM.png)
